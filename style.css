@@ -55,6 +55,12 @@ border-radius: 100%;
 }
 #projects{background: #020024;
 background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);}
-.contact{background-color: #020024;}
+.dark-mode {
+  background-color: #020024; color: azure;
+}
+button, p{
+font: size 2rem;
+}
+.contact{background-color: #020024; color: azure;}
 .contactinfo{text-align: center;}
 .submit{background-color: #22C1C3; text-align: center;}
